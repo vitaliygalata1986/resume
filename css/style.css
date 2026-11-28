@@ -192,6 +192,9 @@ address { font-style: normal; }
   font-size: clamp(1rem, 1.75vw, 1.125rem);
 }
 
+.hero__salary { margin-block-start: .75rem; color: var(--color-muted); }
+.hero__salary strong { color: var(--color-text); }
+
 .hero__actions, .link-list {
   display: flex;
   flex-wrap: wrap;

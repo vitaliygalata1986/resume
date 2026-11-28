@@ -32,6 +32,7 @@
   .hero__title { max-width: none; font-size: 25pt; letter-spacing: -.03em; }
   .hero__name { margin-block-end: 1mm; font-size: 12pt; }
   .hero__stack { margin-block-start: 1.5mm; font-size: 9pt; }
+  .hero__salary { margin-block-start: 1mm; }
   .portrait { display: block; width: auto; padding: 0; border: 0; }
   .portrait__meta { display: flex; gap: 4mm; padding: 1.5mm 0 0; font-size: 8.5pt; }
   .portrait__status::before { display: none; }
