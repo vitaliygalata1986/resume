@@ -17,6 +17,8 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 ## Публікація на GitHub Pages
 
+Опубліковані версії сайту · [Українська](https://vitaliygalata1986.github.io/resume/) · [English](https://vitaliygalata1986.github.io/resume/en/)
+
 1. Завантажте файли проєкту в корінь потрібної гілки репозиторію GitHub.
 2. У **Settings → Pages → Build and deployment → Source** виберіть **Deploy from a branch**.
 3. Виберіть гілку з файлами сайту, папку **/(root)** і натисніть **Save**.
