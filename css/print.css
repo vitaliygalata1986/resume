@@ -19,11 +19,10 @@
   a { color: inherit; text-decoration: none; }
 
   .site-header, .skip-link, .site-footer, .hero__description, .hero__actions, .hero__links,
-  .highlights, .portrait__image, .portrait picture, .portfolio-nav,
-  .portfolio-group:not(.portfolio-group--personal), .grid--projects,
-  .project__visual, .project__description, .project__links, .timeline__links,
-  .timeline__points--expanded,
-  .certificate__image-link, .portrait__location img, .contact__channel img,
+  .highlights, .portrait, .grid--projects,
+  .project__visual, .project__description, .project__links,
+  .timeline__points--expanded, .work-samples, .work-samples__more,
+  .certificate__image-link, .certifications__document, .hero__location img, .contact__channel img,
   .portfolio-group__featured-title, #strengths, .contact__name,
   .contact__location { display: none; }
 
@@ -33,9 +32,9 @@
   .hero__name { margin-block-end: 1mm; font-size: 12pt; }
   .hero__stack { margin-block-start: 1.5mm; font-size: 9pt; }
   .hero__salary { margin-block-start: 1mm; }
-  .portrait { display: block; width: auto; padding: 0; border: 0; }
-  .portrait__meta { display: flex; gap: 4mm; padding: 1.5mm 0 0; font-size: 8.5pt; }
-  .portrait__status::before { display: none; }
+  .hero__meta { display: flex; flex-wrap: wrap; gap: 1mm 4mm; margin-block-start: 1.5mm; font-size: 8.5pt; }
+  .hero__location, .hero__status { display: block; min-height: 0; }
+  .hero__status::before { display: none; }
   .section__heading { margin-block-end: 2mm; }
   .section__heading .eyebrow { display: none; }
 
@@ -69,7 +68,9 @@
   .timeline__item::before { display: none; }
   .timeline__dates, .timeline__company, .timeline__format { font-size: 8pt; }
   .timeline__company { margin-block-start: .5mm; }
-  .timeline__description, .timeline__points, .timeline__body .tags { margin-block-start: 1mm; }
+  .timeline__description, .timeline__points, .timeline__stack { margin-block-start: 1mm; }
+  .timeline__stack { grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: 1mm; }
+  .timeline__stack-label { padding: 0; font-size: 7.8pt; }
   .timeline__points li + li { margin-block-start: .5mm; }
   .timeline__print-summary { display: block; margin-block-start: 1mm; color: var(--color-muted); }
 
@@ -79,7 +80,8 @@
   .credential, .info-grid__card { padding: 1.5mm; }
   .info-grid__card--wide { grid-column: auto; }
   .credential__date { font-size: 8pt; }
-  .certificate { display: block; margin-block-start: 1.4mm; }
+  .certifications { margin-block-start: 1.4mm; }
+  .certificate { display: block; }
   .info-grid { margin-block-start: 1.4mm; }
 
   .contact {
