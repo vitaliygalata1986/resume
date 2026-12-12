@@ -23,7 +23,7 @@
   .project__visual, .project__description, .project__links,
   .timeline__points--expanded, .work-samples, .work-samples__more,
   .certificate__image-link, .certifications__document, .hero__location img, .contact__channel img,
-  .portfolio-group__featured-title, #strengths, .contact__name,
+  #strengths, .contact__name,
   .contact__location { display: none; }
 
   .hero, .section { padding-block: 2mm; }
@@ -40,7 +40,7 @@
 
   h1, h2, h3, h4, .credential__date { break-after: avoid; }
   h2 { font-size: 15pt; letter-spacing: -.025em; }
-  h3, h4, .portfolio-group__title { font-size: 10.5pt; }
+  h3, h4 { font-size: 10.5pt; }
   p, li { orphans: 2; widows: 2; }
   .prose { max-width: none; }
   .prose p + p { margin-block-start: 1mm; }
@@ -74,7 +74,6 @@
   .timeline__points li + li { margin-block-start: .5mm; }
   .timeline__print-summary { display: block; margin-block-start: 1mm; color: var(--color-muted); }
 
-  .portfolio-group__title { margin-block-end: 1.5mm; }
   .portfolio-group__featured { margin: 0; }
   .project__body, .credential, .info-grid__card { padding: 0; gap: .8mm; }
   .credential, .info-grid__card { padding: 1.5mm; }
