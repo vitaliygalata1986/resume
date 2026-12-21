@@ -1,6 +1,6 @@
 # Віталій Галата · сайт-резюме
 
-Двомовне резюме та портфоліо Full-Stack Web Developer. Українська версія міститься в [index.html](index.html), англійська — в [en/index.html](en/index.html). Для обох сторінок використовуються спільні стилі, системні шрифти та локальні зображення.
+Двомовне резюме та портфоліо Full-Stack Web Developer. Українська версія міститься в [index.html](index.html), англійська — в [en/index.html](en/index.html). Обидві сторінки використовують спільні стилі та локальні зображення. Основний шрифт — Arial із резервним Helvetica. Файли JetBrains Mono для латиниці й кирилиці та [ліцензія SIL OFL](assets/fonts/OFL-JetBrains-Mono.txt) зберігаються в `assets/fonts/`.
 
 ## Локальний перегляд
 
