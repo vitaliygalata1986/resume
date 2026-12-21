@@ -890,8 +890,15 @@ address {
 }
 
 @media (min-width: 30rem) {
-  .highlights {
+  .highlights,
+  .contact__channels {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .contact__channels {
+    column-gap: var(--gap);
+  }
+  .contact__channel:nth-child(2) {
+    border-block-start: 0;
   }
   .highlights__item:first-child {
     grid-column: 1 / -1;
@@ -931,9 +938,6 @@ address {
   .timeline__item {
     grid-template-columns: 12rem minmax(0, 1fr);
   }
-  .contact {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  }
 }
 
 @media (min-width: 48rem) {
@@ -959,6 +963,9 @@ address {
   }
   .about .prose {
     margin-inline-end: var(--portrait-inset);
+  }
+  .contact {
+    grid-template-columns: minmax(0, 1fr) minmax(29rem, 1fr);
   }
 }
 
