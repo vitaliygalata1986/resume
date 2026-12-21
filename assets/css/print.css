@@ -1,5 +1,5 @@
 @media print {
-  @page { size: A4; margin: 12mm 14mm; }
+  @page { size: A4; margin: 10mm; }
 
   :root, .hero {
     color-scheme: light;
@@ -27,7 +27,7 @@
   #strengths, .contact__name,
   .contact__location { display: none; }
 
-  .hero, .section { padding-block: 2mm; }
+  .hero, .section { padding-block: 1.5mm; }
   .hero__layout, .about { display: block; }
   .hero__title { max-width: none; margin: 0; font-size: 25pt; letter-spacing: -.03em; }
   .hero__name { margin-block-end: 1mm; font-size: 12pt; }
@@ -76,10 +76,11 @@
   .timeline__print-summary { display: block; margin-block-start: 1mm; color: var(--color-muted); }
 
   .project__body, .credential, .info-grid__card { padding: 0; gap: .8mm; }
-  .credential, .info-grid__card { padding: 1.5mm; }
+  .card.credential, .info-grid__card { padding: 1.5mm; }
   .info-grid__card--wide { grid-column: auto; }
   .credential__date { font-size: 8pt; }
-  .certifications { margin-block-start: 1.4mm; }
+  .certifications { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-block-start: 1.4mm; }
+  .certifications > h3, #professional-development { grid-column: 1 / -1; }
   .certificate { display: block; }
   .info-grid { margin-block-start: 1.4mm; }
   .language-levels { gap: .8mm; }
